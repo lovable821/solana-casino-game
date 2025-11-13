@@ -92,9 +92,9 @@ The game uses Solana's slot number for randomness:
 
 ## Contact
 
-**Telegram**: [https://t.me/BlackSky_jose](https://t.me/BlackSky_jose)
+**Telegram**: [https://t.me/lovableguy06821](https://t.me/lovableguy06821)
 
-**Twitter**: [https://x.com/BlackSky_jose](https://x.com/BlackSky_jose)
+**Discord**: [rusty06821]
 
 ## License
 
